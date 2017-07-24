@@ -38,14 +38,10 @@ This app is meant for busy professionals, teenagers, and anyone who feels like t
 ### Technical
 
 #### Screens
-- The first screen will have 6 buttons for different types of activities, including hiking, swimming, kayaking, surfing, camping, and. There will be a search bar on the top, buttons that suggest places to go (categories like Hiking, Swimming Pools, etc. that can be implemented with Apple MapKit). At the bottom of the screen, there will be an option to view the most popular places. 
-- In the search bar on the first screen, users can filter their searches by typing in their current location and a category (e.g. Swimming Pools). However, they do not have to put in a category. If they choose to leave the category section blank, Wander will display a single list of all outdoor locations combined. The locations will be ordered by distance (closest locations will be toward the top of the list, while locations that are further away will be toward the bottom of the list).
-- Users can click on any of the locations in the list. They will be directed to a screen with more information about the location (including Yelp reviews) and a Maps views of how to get there. 
-
-If I have time:
-- The first main screen will be the login page. It has the traditional username, password, and sign up bars, as well as the "Forgot your password?" option. 
-- A new user will be directed to a screen that allows them to input all of their information. 
-- When the user clicks on one of the places to visit, a page with reviews of the location will show up. The first button on the page will direct the user to a map with the suggested route to get to the final destination. The second button will be for inviting friends. When a user adds friends to a location he/she has selected, friends can input whether they will be going to the destination as well, or suggest a different location. When multiple locations are suggested, an option to vote will be given.
+- The first four screens will be for registering/logging in.
+- I will have a tab bar controller with 3 tabs. The first tab will have 6 buttons for different types of activities, including hiking, swimming, kayaking, surfing, camping, and. Upon clicking one of these buttons, a user will be directed to a list of places to go. They can then select only 3 locations.
+- The next tab will allow the user to create an event with friends. The friends will be able to vote on the three locations the user selected.
+- The third tab will show all the different events that the user has been invited to. They will be allowed to vote on these events. 
 
 #### External services
 * [list which APIs or external services will your app use?] Apple Maps API (MapKit), Trail API, Yelp API (to implement Yelp reviews if there are any)

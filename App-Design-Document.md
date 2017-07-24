@@ -20,17 +20,15 @@
 ### App Design
 
 #### Objective
-Wander recommends nearby locations that are fun to visit with friends and family to promote spending time outdoors and enjoying nature. Instead of suggesting places like restaurants and shops, Wander will recommend hiking trails and nearby parks/beaches. Anyone can log in, put in their current location, and be provided with a list of locations. 
+TripPlanner contains a compiled list of nearby outdoor locations to go, and people can create polls to figure out which place to visit together. TripPlanner displays locations that are fun to visit with friends and family to promote spending time outdoors and enjoying nature. Instead of suggesting places like restaurants and shops, TripPlanner will recommend hiking trails and nearby parks/beaches. Anyone can log in, put in their current location, be provided with a list of locations, and vote. 
 
-If I have time, Wander will also allow users can input how much time they have to spend on an activity, and Wander suggests activities that are perfectly tailored to that given amount of time. Users can also add friends on Wander and schedule group activities by voting. 
-
-The experiences and memories that Wander helps create are invaluable.
+The experiences and memories that TripPlanner helps create are invaluable.
 
 #### Audience 
 This app is meant for busy professionals, teenagers, and anyone who feels like they aren't getting enough fun in the sun.
 
 #### Experience
-- A normal user would occasionally search for locations to visit. 
+- A normal user would occasionally search for locations to visit and vote on locations from time to time.
 - A power user would use the app more frequently and invite friends to vote on different locations.
 
 [Back to top ^](#)
@@ -40,7 +38,7 @@ This app is meant for busy professionals, teenagers, and anyone who feels like t
 ### Technical
 
 #### Screens
-- The first screen will look similar to the first screen of Yelp. There will be a search bar on the top, buttons that suggest places to go (categories like Hiking, Swimming Pools, etc. that can be implemented with Apple MapKit). At the bottom of the screen, there will be an option to view the most popular places. 
+- The first screen will have 6 buttons for different types of activities, including hiking, swimming, kayaking, surfing, camping, and. There will be a search bar on the top, buttons that suggest places to go (categories like Hiking, Swimming Pools, etc. that can be implemented with Apple MapKit). At the bottom of the screen, there will be an option to view the most popular places. 
 - In the search bar on the first screen, users can filter their searches by typing in their current location and a category (e.g. Swimming Pools). However, they do not have to put in a category. If they choose to leave the category section blank, Wander will display a single list of all outdoor locations combined. The locations will be ordered by distance (closest locations will be toward the top of the list, while locations that are further away will be toward the bottom of the list).
 - Users can click on any of the locations in the list. They will be directed to a screen with more information about the location (including Yelp reviews) and a Maps views of how to get there. 
 
